@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+  <title>For My Love ❤️</title>
+  <style>
+    body {
+      text-align: center;
+      font-family: Arial;
+      background: linear-gradient(to right, pink, lightcoral);
+      color: white;
+    }
+
+    h1 {
+      margin-top: 50px;
+    }
+
+    #heart {
+      font-size: 80px;
+      animation: pulse 1s infinite;
+    }
+
+    @keyframes pulse {
+      0% {transform: scale(1);}
+      50% {transform: scale(1.2);}
+      100% {transform: scale(1);}
+    }
+
+    a {
+      display: inline-block;
+      margin-top: 30px;
+      padding: 10px 20px;
+      background-color: white;
+      color: pink;
+      text-decoration: none;
+      border-radius: 10px;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    a:hover {
+      background-color: lightpink;
+      color: white;
+    }
+  </style>
+</head>
+
+<body>
+
+<h1>For My Beautiful My Soulmate ❤️</h1>
+
+<div id="heart">💖</div>
+
+<h2 id="text"></h2>
+<h3 id="counter"></h3>
+
+<!-- Link to another HTML page -->
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Secret for You 💌</title>
+</head>
+
+<body style="text-align:center; font-family:sans-serif; margin-top:80px;">
+
+<h2>💌 A Secret Message For You</h2>
+
+<button onclick="reveal()" style="padding:10px 20px; font-size:18px;">
+Tap to Reveal ❤️
+</button>
+
+<p id="msg" style="font-size:20px; color:crimson; margin-top:20px;"></p>
+
+<script>
+function reveal() {
+  document.getElementById("msg").innerHTML =
+  "28.07.2020 is the day I met you, Ruqayyah the start of something beautiful. Since then, your smile and heart have filled my life with warmth. “Rubrayyah” is our story in one name, two hearts connected, growing in love and gratitude every day. 💖 ";
+}
+</script>
+
+</body>
+</html>
+
+<script>
+  const messages = [
+    "You are my happiness 😊",
+    "You are my dream come true 💫",
+    "You make my life easier 💕",
+    "You make my life interesting 🥰",
+    "You make my life brighter ☀️",
+    "Ruqayyah I love you so so much ❤️‍🔥",
+    "You are my darling baby girl ❤️",
+    "My Queen 👑",
+    "My Soulmate 🫂",
+    "My passion and inspiration ❤️‍🔥",
+    "I love you more every day 💕"
+  ];
+
+  let i = 0;
+  setInterval(() => {
+    document.getElementById("text").innerHTML = messages[i];
+    i = (i + 1) % messages.length;
+  }, 2000);
+
+  let love = 0;
+  setInterval(() => {
+    love++;
+    document.getElementById("counter").innerHTML =
+      "My love for you grows every second: " + love + " ❤️";
+  }, 1000);
+</script>
+
+</body>
+</html>
